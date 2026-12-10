@@ -12,12 +12,12 @@ html, body {
 
 body {
   margin: 0;
+  font-family: 'Satoshi', sans-serif;
 }
 
 .site-nav {
   padding-block: 1rem;
   color: #000;
-  font-family: 'Satoshi', sans-serif;
   font-weight: 400;
 }
 
@@ -33,6 +33,55 @@ body {
 
 h1 {
   margin-inline: 8px;
-  font-family: 'Satoshi', sans-serif;
   font-weight: 400;
+}
+
+.site-nav a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  text-decoration: underline;
+}
+
+.about {
+  max-width: 56rem;
+  margin: 3rem auto;
+  padding-inline: 1rem;
+}
+
+.about h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 400;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: minmax(0, 16rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 5vw, 4rem);
+}
+
+.about-content img {
+  display: block;
+  width: 100%;
+  max-width: 16rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about-content p {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 36rem) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
 }
