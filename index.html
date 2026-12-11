@@ -1,16 +1,18 @@
+---
+---
 <!DOCTYPE html>
 <html>
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/png" href="./assets/agnes_pt5_icon.png">
     <title>siri's portfolio</title>
-    <link rel="stylesheet" href="style.css?v=about">
+    <link rel="stylesheet" href="style.css?v=work">
   </head>
   <body>
     <nav class="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="#about">about</a></li>
-        <li>work</li>
+        <li><a href="#work">work</a></li>
         <li>fun</li>
       </ul>
     </nav>
@@ -22,6 +24,12 @@
           <img src="assets/headshot_2%20copy.png" alt="Siri's headshot">
           <p>Senior at Cornell University College of Engineering, B.S. in computer science, expected graduation December 2026. AI/ML &amp; multimodal/world-model/robotics experience, software engineering skills, and demonstrated leadership.</p>
         </div>
+      </section>
+      <section class="work" id="work" aria-labelledby="work-heading">
+        <h2 id="work-heading">work</h2>
+        <article>
+          {% include aintropy.html %}
+        </article>
       </section>
     </main>
   </body>

@@ -1,0 +1,16 @@
+<p>This summer, I interned at <a href="https://aintropy.ai/">AIntropy</a>, an early-stage startup. I helped design and implement a software development kit (SDK) for curation of model training data.</p>
+
+<details>
+  <summary>more</summary>
+  <p>We were evaluating the <a href="https://diamond-wm.github.io/">DIAMOND</a> diffusion world model on Counter Strike: Global Offensive (a first person shooter video game) and noticed that the model struggled with collisions: <strong>when a player walked into a wall or other solid object, the generated frames would blur or become visually inconsistent</strong>. We realized this was because competitive players rarely walk directly into walls, meaning collision events are underrepresented in training data, even though understanding physical constraints is essential for accurate world modeling and a qualitatively logical gameplay experience.</p>
+
+  <p>To address this behavioral gap, I designed and implemented a <strong>physics-based data curation pipeline</strong> to identify and upsample existing collision events in gameplay datasets. I used <strong>player telemetry</strong> and <strong>game map geometry</strong> to detect when a player's actual movement deviates from expected unobstructed motion. By highlighting physically informative, out-of-distribution episodes that could then be upsampled, I provided a way to improve <strong>model training data coverage</strong> of collisions and other map geometry interactions, and support the development of more <strong>physically consistent world models</strong>.</p>
+</details>
+
+<p>Things I learned from this experience:</p>
+<ul>
+  <li>Working efficiently with large datasets and virtual machines on <strong>Google Cloud Program (GCP)</strong></li>
+  <li>Using an agent and harness (<strong>Claude Code</strong>) for industry-level software development</li>
+  <li>Participating in the software development cycle (weekly sprints, daily stand-ups)</li>
+  <li>Keeping up-to-date with the state of industry in physical AI and world model development</li>
+</ul>

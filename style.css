@@ -10,6 +10,13 @@ html, body {
   background-color: #fa82be;
 }
 
+@font-face {
+  font-family: 'Satoshi';
+  src: url('assets/Satoshi_Complete/Fonts/WEB/fonts/Satoshi-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
 body {
   margin: 0;
   font-family: 'Satoshi', sans-serif;
@@ -46,16 +53,28 @@ h1 {
   text-decoration: underline;
 }
 
-.about {
+.about,
+.work {
   max-width: 56rem;
   margin: 3rem auto;
   padding-inline: 1rem;
 }
 
-.about h2 {
+.about h2,
+.work h2 {
   margin: 0 0 1.25rem;
   font-size: clamp(2.25rem, 5vw, 3.5rem);
   font-weight: 400;
+}
+
+.work article {
+  max-width: 70ch;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.work summary {
+  cursor: pointer;
 }
 
 .about-content {
