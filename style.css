@@ -73,6 +73,12 @@ h1 {
   line-height: 1.6;
 }
 
+.work .internship-heading {
+  margin: 0;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 400;
+}
+
 .work summary {
   cursor: pointer;
 }

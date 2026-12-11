@@ -1,8 +1,11 @@
-<p>This summer, I interned at <a href="https://aintropy.ai/">AIntropy</a>, an early-stage startup. I helped design and implement a software development kit (SDK) for curation of model training data.</p>
+{% assign heading_level = include.heading_level | default: 1 %}
+<h{{ heading_level }} class="internship-heading">may-aug 2026: summer internship at ai startup</h{{ heading_level }}>
+
+<p>This summer, I interned at <a href="https://aintropy.ai/" target="_blank" rel="noopener">AIntropy</a>, an early-stage startup. I helped design and implement a software development kit (SDK) for curation of model training data.</p>
 
 <details>
   <summary>more</summary>
-  <p>We were evaluating the <a href="https://diamond-wm.github.io/">DIAMOND</a> diffusion world model on Counter Strike: Global Offensive (a first person shooter video game) and noticed that the model struggled with collisions: <strong>when a player walked into a wall or other solid object, the generated frames would blur or become visually inconsistent</strong>. We realized this was because competitive players rarely walk directly into walls, meaning collision events are underrepresented in training data, even though understanding physical constraints is essential for accurate world modeling and a qualitatively logical gameplay experience.</p>
+  <p>We were evaluating the <a href="https://diamond-wm.github.io/" target="_blank" rel="noopener">DIAMOND</a> diffusion world model on Counter Strike: Global Offensive (a first person shooter video game) and noticed that the model struggled with collisions: <strong>when a player walked into a wall or other solid object, the generated frames would blur or become visually inconsistent</strong>. We realized this was because competitive players rarely walk directly into walls, meaning collision events are underrepresented in training data, even though understanding physical constraints is essential for accurate world modeling and a qualitatively logical gameplay experience.</p>
 
   <p>To address this behavioral gap, I designed and implemented a <strong>physics-based data curation pipeline</strong> to identify and upsample existing collision events in gameplay datasets. I used <strong>player telemetry</strong> and <strong>game map geometry</strong> to detect when a player's actual movement deviates from expected unobstructed motion. By highlighting physically informative, out-of-distribution episodes that could then be upsampled, I provided a way to improve <strong>model training data coverage</strong> of collisions and other map geometry interactions, and support the development of more <strong>physically consistent world models</strong>.</p>
 </details>
