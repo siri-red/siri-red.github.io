@@ -26,6 +26,8 @@ body {
   position: sticky;
   top: 0;
   z-index: 1;
+  display: flex;
+  align-items: center;
   padding-block: 1rem;
   background-color: #fa82be;
   color: #000;
@@ -43,9 +45,8 @@ body {
   text-align: center;
 }
 
-h1 {
-  margin-inline: 8px;
-  font-weight: 400;
+.site-name {
+  margin-inline-start: 1rem;
 }
 
 .site-nav a {
