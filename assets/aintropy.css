@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'Sentient';
+  src: url('Sentient_Complete/Fonts/WEB/fonts/Sentient-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sentient';
+  src: url('Sentient_Complete/Fonts/WEB/fonts/Sentient-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+.internship-details {
+  margin-block-start: 0.5rem;
+  padding: 1rem;
+  background-color: #fa98c9;
+  font-family: 'Sentient', serif;
+}
+
+.internship-details p {
+  margin: 0;
+}
+
+.internship-details p + p {
+  margin-block-start: 1em;
+}
