@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/png" href="./assets/agnes_pt5_icon.png">
     <title>siri's portfolio</title>
-    <link rel="stylesheet" href="style.css?v=nav-name">
+    <link rel="stylesheet" href="style.css?v=work-entries">
     <link rel="stylesheet" href="assets/aintropy.css?v=sentient-medium">
   </head>
   <body>
@@ -28,14 +28,8 @@
       </section>
       <section class="work" id="work" aria-labelledby="work-heading">
         <h2 id="work-heading">work</h2>
-        <article>
-          {% include aintropy.html heading_level=3 %}
-        </article>
-        <article>
-          <h3>april 2026: sequencer-synthesizer-visualizer</h3>
-          <p>For CS 6682: Computation for Content Creation with Prof. Abe Davis, my friend and I developed a browser-based software synthesizer, sequencer, and audio visualizer in JavaScript, to teach fundamental concepts in sound generation and music/sound theory.</p>
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/GIT4FMoFiY0?si=bf66ahDjisdXSudO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </article>
+        {% include work-entry.html title="may-aug 2026: summer internship at ai startup" body="aintropy.html" %}
+        {% include work-entry.html title="april 2026: sequencer-synthesizer-visualizer" body="sequencer.html" %}
       </section>
     </main>
   </body>
