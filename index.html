@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/png" href="./assets/agnes_pt5_icon.png">
     <title>siri's portfolio</title>
-    <link rel="stylesheet" href="style.css?v=work-bento">
+    <link rel="stylesheet" href="style.css?v=fun-gallery">
     <link rel="stylesheet" href="assets/aintropy.css?v=sentient-medium">
     <link rel="stylesheet" href="components/photo-card/photo-card.css">
     <link rel="stylesheet" href="components/scrapbook/scrapbook.css">
@@ -19,7 +19,7 @@
       <ul>
         <li><a href="#about">about</a></li>
         <li><a href="#work">work</a></li>
-        <li>fun</li>
+        <li><a href="#fun">fun</a></li>
       </ul>
     </nav>
     <main>
@@ -35,6 +35,18 @@
         {% include work-entry.html title="may-aug 2026: summer internship at ai startup" body="aintropy.html" %}
         {% include work-entry.html title="april 2026: sequencer-synthesizer-visualizer" body="sequencer.html" %}
         {% include work-entry.html title="sept 2023-dec 2026: student-led volunteer peer support organization" body="ears.html" %}
+      </section>
+      <section class="fun" id="fun" aria-labelledby="fun-heading">
+        <h2 id="fun-heading">fun</h2>
+        <p>my hobbies include folding origami, fostering cats and dogs, sewing, and baking</p>
+        <div class="fun-gallery">
+          {% assign fun_cards = site.static_files | where: "extname", ".json" | sort: "path" %}
+          {% for card in fun_cards %}
+            {% if card.path contains "/assets/fun/" %}
+              <photo-card src="{{ card.path | relative_url | escape }}"></photo-card>
+            {% endif %}
+          {% endfor %}
+        </div>
       </section>
     </main>
   </body>
