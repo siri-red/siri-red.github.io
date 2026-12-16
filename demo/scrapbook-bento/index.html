@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scrapbook bento</title>
+  <link rel="icon" href="../../assets/agnes_pt5_icon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../components/photo-card/photo-card.css">
+  <link rel="stylesheet" href="../../components/scrapbook/scrapbook.css">
+  <link rel="stylesheet" href="../../components/scrapbook-bento/scrapbook-bento.css">
+  <link rel="stylesheet" href="../scrapbooks/demo.css">
+  <script type="module" src="../../components/scrapbook-bento/scrapbook-bento.js"></script>
+  <script defer src="../scrapbooks/demo.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Scrapbook bento</h1>
+      <label for="width">Container width</label>
+      <input type="range" id="width" min="240" max="1200" value="640">
+      <output for="width"></output>
+    </header>
+    <div id="examples">
+      <scrapbook-bento src="../../assets/scrapbook-bentos/volunteer-experience.json"></scrapbook-bento>
+    </div>
+  </main>
+</body>
+</html>

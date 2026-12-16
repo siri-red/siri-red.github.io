@@ -96,6 +96,17 @@ body {
   aspect-ratio: 16 / 9;
 }
 
+/* Keep keyboard focus clear of the sticky navigation. */
+.work scrapbook-bento > .bento-back,
+.work scrapbook-preview > button {
+  scroll-margin-top: 4rem;
+}
+
+/* At the end of the page, preserve scroll space while the gallery loads. */
+.work scrapbook-bento > photo-scrapbook {
+  min-height: calc(100svh - 8rem);
+}
+
 .work summary {
   cursor: pointer;
 }

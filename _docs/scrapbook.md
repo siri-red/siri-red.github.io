@@ -6,7 +6,7 @@
   configuration and creates one existing `<photo-card src="…">` per reference.
   `scrapbook.css` handles layout. No framework, runtime package or JS build is required.
 - `assets/scrapbooks/` contains the four EARS sources in display order below.
-  Use these paths for integration. The portfolio has no Scrapbook initialization yet.
+  Use these paths for integration. The portfolio loads one selected book via [ScrapbookBento](scrapbook-bento.md).
 - `demo/scrapbooks/ears.html` mounts all four. The adjacent `index.html` uses
   separate local JSON fixtures for regression tests, including missing lists and shared cards.
 

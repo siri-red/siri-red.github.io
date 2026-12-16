@@ -3,8 +3,8 @@
 ## Where to start
 
 The GitHub Pages homepage uses Jekyll. `index.html` renders the EARS entry through
-`_includes/work-entry.html` and `_includes/ears.html`. The homepage currently has
-no PhotoCard initialization. The completed [Scrapbook](scrapbook.md) owns the
+`_includes/work-entry.html` and `_includes/ears.html`. The homepage loads PhotoCard through
+[ScrapbookBento](scrapbook-bento.md) when a book opens. The completed [Scrapbook](scrapbook.md) owns the
 heading, bullet list, ordered references and layout. It creates one `<photo-card>`
 per reference. See its handoff guide for the planned ScrapbookBento parent.
 

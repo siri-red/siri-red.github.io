@@ -1,0 +1,20 @@
+{
+  "id": "volunteer-experience",
+  "roles": [
+    "Co-President",
+    "Advanced Training Lead",
+    "Peer Mentor"
+  ],
+  "tiles": {
+    "operations": {
+      "scrapbookId": "operations-logistics",
+      "previewPhotoCards": ["ch_storage_closet_2", "wsh_storage", "ch_storage_temp_room"]
+    },
+    "research": {
+      "scrapbookId": "research-development",
+      "previewPhotoCards": ["cat_mood_meter", "lions_mood_meter"]
+    },
+    "events": { "scrapbookId": "events-outreach" },
+    "leadership": { "scrapbookId": "leadership-people-management" }
+  }
+}
