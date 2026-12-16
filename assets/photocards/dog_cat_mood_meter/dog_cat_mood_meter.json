@@ -1,0 +1,11 @@
+{
+  "id": "dog_cat_mood_meter",
+  "image": "dog_cat_mood_meter.png",
+  "alt": "9 images of dogs and cats with different facial/bodily expressions",
+  "caption": {
+    "short": "dog/cat mood meter",
+    "long": "which animal do you feel like today?"
+  },
+  "instagramUrl": null,
+  "annotation": null
+}

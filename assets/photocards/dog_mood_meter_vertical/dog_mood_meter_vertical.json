@@ -1,0 +1,11 @@
+{
+  "id": "dog_mood_meter_vertical",
+  "image": "dog_mood_meter_vertical.png",
+  "alt": "9 images of dogs with different facial/bodily expressions",
+  "caption": {
+    "short": "dog mood meter",
+    "long": "which dog do you feel like today?"
+  },
+  "instagramUrl": null,
+  "annotation": null
+}

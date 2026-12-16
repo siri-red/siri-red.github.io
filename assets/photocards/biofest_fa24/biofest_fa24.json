@@ -1,0 +1,21 @@
+{
+  "id": "biofest_fa24",
+  "image": "biofest_fa24.png",
+  "alt": "EARS biofest recap. \"meet us at clubfest at barton hall on saturday as well! sign up for training in our bio!\" picture of tabling with red circle and arrow pointing at siri",
+  "caption": {
+    "short": "my first time tabling for outreach!",
+    "long": "my first time tabling for outreach in my sophomore fall! this was biofest 🦠"
+  },
+  "instagramUrl": "https://www.instagram.com/p/C_mNH-jNeDJ/",
+  "annotation": {
+    "circle": {
+      "cx": 0.695747,
+      "cy": 0.517752,
+      "rx": 0.035088,
+      "ry": 0.048738
+    },
+    "showArrow": true,
+    "color": "#fd0d0d",
+    "strokeWidth": 2.5
+  }
+}

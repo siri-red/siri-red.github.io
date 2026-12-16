@@ -1,0 +1,153 @@
+@import "../expand-indicator/expand-indicator.css";
+
+photo-card {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+photo-card > figure {
+  position: relative;
+  margin: 0;
+}
+
+:is(photo-card, .photo-lightbox) .photo-instagram {
+  position: absolute;
+  top: 0.275rem;
+  right: 0.275rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+}
+
+.photo-lightbox .photo-instagram {
+  z-index: 1;
+  top: 3.5rem;
+  right: 0.5rem;
+}
+
+:is(photo-card, .photo-lightbox) .photo-instagram::before {
+  content: "";
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 70%) url("instagram.svg") center / 1.25rem no-repeat;
+}
+
+:is(photo-card, .photo-lightbox) .photo-frame {
+  position: relative;
+  display: block;
+}
+
+.photo-lightbox .photo-frame {
+  width: fit-content;
+  max-width: 100%;
+  margin: auto;
+}
+
+.photo-frame > .photo-annotation {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+photo-card .photo-frame > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+photo-card > figure > figcaption {
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+photo-card .photo-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+html:has(dialog.photo-lightbox[open]),
+body:has(> dialog.photo-lightbox[open]) {
+  overflow: hidden;
+}
+
+dialog.photo-lightbox {
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: min(96vw, 72rem);
+  max-height: 94dvh;
+  padding: 0;
+  border: 0;
+  background: #fa82be;
+  color: black;
+  overscroll-behavior: contain;
+}
+
+dialog.photo-lightbox::backdrop {
+  background: rgb(0 0 0 / 80%);
+}
+
+.photo-lightbox img {
+  display: block;
+  max-width: 100%;
+  max-height: 72dvh;
+  margin: auto;
+}
+
+.photo-lightbox p {
+  width: 0;
+  min-width: 100%;
+  box-sizing: border-box;
+  padding: 0 1rem;
+  margin: 0.65rem 0;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+.photo-lightbox .photo-close {
+  position: absolute;
+  z-index: 1;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: rgb(0 0 0 / 75%);
+  color: white;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border-radius: 50%;
+  border: 0;
+  cursor: pointer;
+}
+
+.photo-lightbox .photo-close::before,
+.photo-lightbox .photo-close::after {
+  content: "";
+  grid-area: 1 / 1;
+  width: 1.25rem;
+  height: 2px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.photo-lightbox .photo-close::after {
+  transform: rotate(-45deg);
+}
+
+:is(photo-card, .photo-lightbox) .photo-instagram:focus-visible,
+photo-card .photo-trigger:focus-visible,
+.photo-lightbox .photo-close:focus-visible {
+  outline: 3px solid white;
+  box-shadow: 0 0 0 5px black;
+}

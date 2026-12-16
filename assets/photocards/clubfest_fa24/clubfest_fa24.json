@@ -1,0 +1,21 @@
+{
+  "id": "clubfest_fa24",
+  "image": "clubfest_fa24.png",
+  "alt": "\"EARS clubfest recap!\" 4 pictures: ears volunteers with touchdown the bear, ears volunteers with ears trifold poster, touchdown the bear, and cornell lion dance\"",
+  "caption": {
+    "short": "met touchdown at clubfest '24",
+    "long": null
+  },
+  "instagramUrl": null,
+  "annotation": {
+    "circle": {
+      "cx": 0.102407,
+      "cy": 0.236423,
+      "rx": 0.053453,
+      "ry": 0.073959
+    },
+    "showArrow": true,
+    "color": "#ff1414",
+    "strokeWidth": 3
+  }
+}

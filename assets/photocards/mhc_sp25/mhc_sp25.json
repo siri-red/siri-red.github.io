@@ -1,0 +1,21 @@
+{
+  "id": "mhc_sp25",
+  "image": "mhc_sp25.png",
+  "alt": "\"EARS mental health conference. thank you for coming!\" 4 pictures: food, ears volunteers, body positive cornell volunteer, ears white stuffed bear",
+  "caption": {
+    "short": "april '25 mental health conference",
+    "long": "i look very disheveled but content after helping to clean up the spring '25 mental health conference"
+  },
+  "instagramUrl": "https://www.instagram.com/p/DJIkfr1Ns4W/",
+  "annotation": {
+    "circle": {
+      "cx": 0.654854,
+      "cy": 0.491798,
+      "rx": 0.054044,
+      "ry": 0.054595
+    },
+    "showArrow": true,
+    "color": "#fd0d0d",
+    "strokeWidth": 3
+  }
+}

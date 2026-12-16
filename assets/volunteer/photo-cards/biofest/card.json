@@ -1,0 +1,19 @@
+{
+  "id": "biofest",
+  "image": "photo.png",
+  "alt": "Biofest recap collage with photos of the EARS team and a handwritten sign.",
+  "caption": {
+    "short": "A few snapshots from Biofest, fall 2024.",
+    "long": null
+  },
+  "instagramUrl": "https://www.instagram.com/p/C_mNH-jNeDJ/",
+  "annotation": {
+    "circle": {
+      "cx": 0.685,
+      "cy": 0.56,
+      "rx": 0.253,
+      "ry": 0.154
+    },
+    "showArrow": true
+  }
+}

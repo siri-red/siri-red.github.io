@@ -1,0 +1,33 @@
+/* Place inside a positioned interactive element. */
+.expand-indicator {
+  position: absolute;
+  bottom: 0.65rem;
+  right: 0.65rem;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 70%);
+  color: white;
+  pointer-events: none;
+}
+
+.expand-indicator::before {
+  content: "";
+  width: 1.125rem;
+  height: 1.125rem;
+  background: currentColor;
+  mask: url("expand.svg") center / contain no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .expand-indicator::before {
+    animation: expand-pulse 1.92s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes expand-pulse {
+  from { transform: scale(0.78); }
+  to { transform: scale(1.16); }
+}

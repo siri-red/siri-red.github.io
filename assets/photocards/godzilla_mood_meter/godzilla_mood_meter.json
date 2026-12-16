@@ -1,0 +1,11 @@
+{
+  "id": "godzilla_mood_meter",
+  "image": "godzilla_mood_meter.png",
+  "alt": "9 images of godzilla with different facial/bodily expressions",
+  "caption": {
+    "short": "godzilla mood meter",
+    "long": "which godzilla do you feel like today?"
+  },
+  "instagramUrl": null,
+  "annotation": null
+}

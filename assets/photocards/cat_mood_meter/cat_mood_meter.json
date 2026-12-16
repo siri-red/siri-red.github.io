@@ -1,0 +1,11 @@
+{
+  "id": "cat_mood_meter",
+  "image": "cat_mood_meter.png",
+  "alt": "9 images of cats with different facial/bodily expressions",
+  "caption": {
+    "short": "cat mood meter!",
+    "long": "which cat do you identify with the most today?!"
+  },
+  "instagramUrl": null,
+  "annotation": null
+}

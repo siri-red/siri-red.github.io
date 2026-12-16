@@ -1,0 +1,19 @@
+{
+  "id": "chalking",
+  "image": "photo.jpg",
+  "alt": "A chalk rainbow and EARS drop-in hours on a Cornell walkway.",
+  "caption": {
+    "short": "Chalking on campus",
+    "long": "A rainbow and a little sidewalk chalk helped us share where and when students could find EARS."
+  },
+  "instagramUrl": null,
+  "annotation": {
+    "circle": {
+      "cx": 0.334,
+      "cy": 0.468,
+      "rx": 0.233,
+      "ry": 0.066
+    },
+    "showArrow": false
+  }
+}
