@@ -80,10 +80,21 @@ body {
   line-height: 1.6;
 }
 
-.work .internship-heading {
+.work article + article {
+  margin-top: 2rem;
+}
+
+.work h3 {
   margin: 0;
   font-size: clamp(1.4rem, 3vw, 2rem);
   font-weight: 400;
+}
+
+.work iframe {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
 .work summary {
