@@ -1,0 +1,40 @@
+main {
+  max-width: 1200px;
+  margin: 2rem auto 4rem;
+  padding-inline: 1rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 1.125rem;
+  margin: 0 auto 0 0;
+}
+
+input {
+  flex: 1 1 12rem;
+  max-width: 22rem;
+  margin: 0;
+  height: 44px;
+  accent-color: black;
+}
+
+output {
+  min-width: 4rem;
+  font-variant-numeric: tabular-nums;
+}
+
+#examples {
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+photo-scrapbook + photo-scrapbook {
+  margin-top: clamp(3rem, 6vw, 5rem);
+}

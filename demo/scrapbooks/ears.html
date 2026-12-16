@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EARS scrapbook preview</title>
+  <link rel="icon" href="../../assets/agnes_pt5_icon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../components/photo-card/photo-card.css">
+  <link rel="stylesheet" href="../../components/scrapbook/scrapbook.css">
+  <link rel="stylesheet" href="demo.css">
+  <script type="module" src="../../components/scrapbook/scrapbook.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>EARS scrapbook preview</h1>
+      <label for="width">Container width</label>
+      <input type="range" id="width" min="240" max="1200" value="1088">
+      <output for="width"></output>
+    </header>
+    <div id="examples">
+      <photo-scrapbook id="operations-logistics" src="../../assets/scrapbooks/operations-logistics.json"></photo-scrapbook>
+      <photo-scrapbook id="research-development" src="../../assets/scrapbooks/research-development.json"></photo-scrapbook>
+      <photo-scrapbook id="events-outreach" src="../../assets/scrapbooks/events-outreach.json"></photo-scrapbook>
+      <photo-scrapbook id="leadership-people-management" src="../../assets/scrapbooks/leadership-people-management.json"></photo-scrapbook>
+    </div>
+  </main>
+</body>
+</html>

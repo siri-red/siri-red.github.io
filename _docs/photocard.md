@@ -4,9 +4,9 @@
 
 The GitHub Pages homepage uses Jekyll. `index.html` renders the EARS entry through
 `_includes/work-entry.html` and `_includes/ears.html`. The homepage currently has
-no PhotoCard initialization. For the next phase, let Scrapbook own the heading,
-bullet list, ordered card references and layout. Reuse one `<photo-card>` per
-reference. No framework, build step for JavaScript or changes to PhotoCard are needed.
+no PhotoCard initialization. The completed [Scrapbook](scrapbook.md) owns the
+heading, bullet list, ordered references and layout. It creates one `<photo-card>`
+per reference. See its handoff guide for the planned ScrapbookBento parent.
 
 | Path | Responsibility |
 | --- | --- |
@@ -43,30 +43,9 @@ All 34 exports checked at handoff have unique IDs matching their stems and
 case-correct image references. Keep that convention or supply an explicit
 ID-to-URL map for exceptions. Static hosting provides no card directory index.
 
-Example for a future module at `components/scrapbook/scrapbook.js`. Importing the
-module here can replace the page's module script. Keep the stylesheet on the page.
-The caller supplies an empty, dedicated `<ol>` after its heading and bullets.
-
-```js
-import '../photo-card/photo-card.js';
-
-const assets = new URL('../../assets/photocards/', import.meta.url);
-
-function renderPhotos(list, ids) {
-  const items = ids.map(id => {
-    const stem = encodeURIComponent(id);
-    const item = document.createElement('li');
-    const card = document.createElement('photo-card');
-    card.setAttribute('src', new URL(stem + '/' + stem + '.json', assets).href);
-    item.append(card);
-    return item;
-  });
-  list.replaceChildren(...items);
-}
-
-// Inside the parent component, using its own ordered list
-renderPhotos(list, ['about_ears_blurb', 'biofest_fa24', 'adv_training_schedule_fa25']);
-```
+See `components/scrapbook/scrapbook.js` for the working ID-to-URL resolver
+and [Scrapbook integration guide](scrapbook.md) for the public API. The module
+imports PhotoCard. Keep the PhotoCard stylesheet on the page.
 
 Use trusted stems from the layout configuration. Create elements in reading
 order so asynchronous loads cannot reorder them. Keep existing nodes on resize.
@@ -165,5 +144,5 @@ folder selection uses browser storage. Screenshots go to
 served build URL ending in a slash to test built demo assets.
 
 The suite covers Chrome viewport emulation. Live deployment, physical devices
-and the future multi-scrapbook layout need separate checks. Add integration
-tests for order across sections, wrapper overflow and late image loads.
+and the planned bento need separate checks. The [Scrapbook suite](scrapbook.md)
+covers order across sections, overflow and delayed metadata loads.
