@@ -43,7 +43,7 @@ scrapbook-bento .bento-overview > .bento-roles {
   display: grid;
   place-items: center;
   padding: var(--tile-padding);
-  background: #fc3a9b;
+  background: var(--bento-accent, #fc3a9b);
   text-transform: lowercase;
   font-weight: 700;
 }

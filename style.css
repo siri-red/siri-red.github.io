@@ -98,6 +98,13 @@ body {
   aspect-ratio: 16 / 9;
 }
 
+.work scrapbook-bento {
+  --bento-accent: #fc3a9b;
+  border: 3px solid var(--bento-accent);
+  border-radius: clamp(1rem, 3vw, 2rem);
+  padding: clamp(0.375rem, 1.5vw, 1rem);
+}
+
 /* Keep keyboard focus clear of the sticky navigation. */
 .work scrapbook-bento > .bento-back,
 .work scrapbook-preview > button {
